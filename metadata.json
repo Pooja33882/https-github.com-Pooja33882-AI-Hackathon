@@ -1,0 +1,5 @@
+{
+  "name": "AI Meeting Assistant",
+  "description": "An AI-powered assistant to enhance meeting productivity. It provides meeting transcription, extracts key action items, and automates the generation of follow-up emails to ensure accountability and clear communication.",
+  "requestFramePermissions": []
+}
